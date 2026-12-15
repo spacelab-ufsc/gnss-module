@@ -3069,7 +3069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3080,7 +3080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://br.mouser.com/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1006_X5R_SMD"
 			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)

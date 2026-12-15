@@ -1,0 +1,32 @@
+### Footprint positions - created on 2026-12-15T09:54:25 ###
+### Printed by KiCad version 10.0.9
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                          Package                                           PosX       PosY       Rot  Side
+J1        SQT-110-01-L-D               SQT11001LD                                    158.7700   -70.7800    0.0000  bottom
+J2        SSQ-126-04-G-D               RHDR52W64P254_2X26_6655X495X864P              118.2713   -61.3409  180.0000  bottom
+J3        SSQ-126-04-G-D               RHDR52W64P254_2X26_6655X495X864P              118.2700   -56.2544  180.0000  bottom
+C1        0.1uF                        C_0805_2012Metric_Pad1.18x1.45mm_HandSolder   119.1500   -70.5000  -90.0000  top
+C2        22pF                         C_0603_1608Metric_Pad1.08x0.95mm_HandSolder   120.8875   -88.7500  180.0000  top
+C3        22pF                         C_0603_1608Metric_Pad1.08x0.95mm_HandSolder   124.8000   -94.5000  180.0000  top
+FB1       BMC-Q1EY0080M                L_0402_1005Metric_Pad0.77x0.64mm_HandSolder   121.2375   -87.4000    0.0000  top
+FB2       BMC-Q1EY0080M                L_0402_1005Metric_Pad0.77x0.64mm_HandSolder   124.0000   -92.6000  -90.0000  top
+FB3       FerriteBead_Small            L_0603_1608Metric                             187.4000   -90.6125  -90.0000  top
+H1        MountingHole                 MountingHole_3mm_Pad                          113.4116   -53.7512  180.0000  top
+H2        MountingHole                 MountingHole_3mm_Pad                          109.5620  -139.4210  180.0000  top
+H3        MountingHole                 MountingHole_3mm_Pad                          187.0870   -53.7460  180.0000  top
+H4        MountingHole                 MountingHole_3mm_Pad                          189.5870  -139.4210  180.0000  top
+H5        MountingHole                 MountingHole_3mm_Pad                          132.6100   -72.2550    0.0000  top
+H6        MountingHole                 MountingHole_3mm_Pad                          132.6100  -137.0250    0.0000  top
+H7        MountingHole                 MountingHole_3mm_Pad                          166.9000   -72.2550    0.0000  top
+H8        MountingHole                 MountingHole_3mm_Pad                          166.9000  -137.0250    0.0000  top
+IC1       CDNBS08-PLC03-6              SOIC127P600X175-8N                            119.1360   -92.5450    0.0000  top
+J4        Conn_01x02_Pin               532614002                                     108.0000  -106.2500   90.0000  top
+J5        Conn_01x02_Pin               532614002                                     108.0750   -92.3250   90.0000  top
+J6        USB_C_Receptacle_USB2.0_16P  USB4110GFA                                    190.5000   -81.8750   90.0000  top
+R1        330                          R_0603_1608Metric_Pad0.98x0.95mm_HandSolder   117.8000   -73.6750  180.0000  top
+R2        120                          R_0603_1608Metric_Pad0.98x0.95mm_HandSolder   113.8000   -92.4000  -90.0000  top
+R3        5K1                          R_0603_1608Metric                             183.8000   -84.0250  -90.0000  top
+R4        5K1                          R_0603_1608Metric                             183.8000   -79.3000   90.0000  top
+U1        TCAN334G                     SOIC127P600X175-8N                            114.2360   -70.0450  180.0000  top
+## End

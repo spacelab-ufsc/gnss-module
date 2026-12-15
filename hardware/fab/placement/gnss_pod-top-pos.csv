@@ -1,5 +1,5 @@
 Ref,Val,Package,PosX,PosY,Rot,Side
-"C1","0.1uF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",119.150000,-70.287500,-90.000000,top
+"C1","0.1uF","C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",119.150000,-70.500000,-90.000000,top
 "C2","22pF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",120.887500,-88.750000,180.000000,top
 "C3","22pF","C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",124.800000,-94.500000,180.000000,top
 "FB1","BMC-Q1EY0080M","L_0402_1005Metric_Pad0.77x0.64mm_HandSolder",121.237500,-87.400000,0.000000,top
